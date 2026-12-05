@@ -1,0 +1,573 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f8fc">
+
+  <title>NOIR Studio | Creative Web Designer & Developer</title>
+  <meta name="description" content="We create elegant websites, digital experiences and modern web solutions. Explore our work and start your next project.">
+  <meta name="author" content="NOIR Studio">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NOIR Studio — Digital Experiences">
+  <meta property="og:description" content="Thoughtful design. Powerful digital experiences.">
+  <meta property="og:image" content="assets/og-image.jpg">
+
+  <link rel="canonical" href="https://example.com/">
+  <link rel="icon" href="assets/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <header class="header" id="header">
+    <div class="container nav-container">
+
+      <a href="#home" class="logo">NOIR<span>®</span></a>
+
+      <nav class="nav" id="nav">
+        <a href="#home" data-i18n="navHome">Home</a>
+        <a href="#work" data-i18n="navWork">Work</a>
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="language-btn" id="languageBtn" type="button">عربي</button>
+        <a href="#contact" class="button button-small" data-i18n="navCta">Start a project ↗</a>
+      </div>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+
+        <div class="hero-content reveal">
+          <div class="availability">
+            <span class="status-dot"></span>
+            <span data-i18n="availability">Available for new projects</span>
+          </div>
+
+          <span class="eyebrow" data-i18n="heroEyebrow">INDEPENDENT DIGITAL CREATOR</span>
+
+          <h1 data-i18n="heroTitle">
+            Building digital experiences that <span>matter.</span>
+          </h1>
+
+          <p class="hero-description" data-i18n="heroDescription">
+            I design and develop modern websites that combine beautiful visuals,
+            thoughtful experiences and powerful functionality.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#work" class="button" data-i18n="heroWork">Explore my work ↗</a>
+            <a href="#contact" class="button button-light" data-i18n="heroContact">Let's talk</a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="#" data-social="github">GitHub ↗</a>
+            <a href="#" data-social="instagram">Instagram ↗</a>
+            <a href="#" data-social="linkedin">LinkedIn ↗</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="visual-top">
+            <span>NOIR® / DIGITAL STUDIO</span>
+            <span>EST. 2026</span>
+          </div>
+
+          <div class="visual-art">
+            <div class="blue-shape shape-one"></div>
+            <div class="blue-shape shape-two"></div>
+            <div class="blue-shape shape-three"></div>
+            <div class="visual-monogram">N.</div>
+          </div>
+
+          <div class="visual-bottom">
+            <span>CREATIVE THINKING</span>
+            <span>DESIGNED WITH PURPOSE.</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="container hero-footer">
+        <span data-i18n="heroFooterLeft">DESIGN · DEVELOPMENT · CREATIVITY</span>
+        <a href="#about" data-i18n="heroFooterRight">DISCOVER MORE ↓</a>
+      </div>
+    </section>
+
+    <!-- TRUST / INTRO -->
+    <section class="intro-section">
+      <div class="container intro-grid">
+        <span class="eyebrow" data-i18n="introEyebrow">A DIFFERENT APPROACH</span>
+        <p data-i18n="introText">
+          Great digital work is more than appearance. It's the perfect balance
+          between <strong>design, performance and experience.</strong>
+        </p>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section work-section" id="work">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <div>
+            <span class="eyebrow" data-i18n="workEyebrow">01 / SELECTED WORK</span>
+            <h2 data-i18n="workTitle">A few things I've <span>created.</span></h2>
+          </div>
+          <p data-i18n="workDescription">
+            A curated selection of digital concepts and creative projects.
+          </p>
+        </div>
+
+        <div class="filters reveal">
+          <button class="filter-btn active" data-filter="all" data-i18n="filterAll">All work</button>
+          <button class="filter-btn" data-filter="web" data-i18n="filterWeb">Websites</button>
+          <button class="filter-btn" data-filter="dashboard" data-i18n="filterDashboard">Dashboards</button>
+          <button class="filter-btn" data-filter="branding" data-i18n="filterBrand">Branding</button>
+        </div>
+
+        <div class="projects-grid">
+
+          <article class="project-card project-wide reveal" data-category="dashboard">
+            <a href="#" class="project-image">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1400&q=85" alt="Business dashboard project concept" loading="lazy">
+              <span class="project-view">VIEW PROJECT ↗</span>
+            </a>
+            <div class="project-details">
+              <div><h3>MONOLITH®</h3><p>Business Dashboard · UI/UX</p></div>
+              <span>01 / 06</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="web">
+            <a href="#" class="project-image">
+              <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1000&q=85" alt="Creative website concept" loading="lazy">
+              <span class="project-view">VIEW PROJECT ↗</span>
+            </a>
+            <div class="project-details">
+              <div><h3>ASTRA STUDIO</h3><p>Creative Website</p></div>
+              <span>02 / 06</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="branding">
+            <a href="#" class="project-image">
+              <img src="https://images.unsplash.com/photo-1549490349-8643362247b5?w=1000&q=85" alt="Abstract brand identity concept" loading="lazy">
+              <span class="project-view">VIEW PROJECT ↗</span>
+            </a>
+            <div class="project-details">
+              <div><h3>ATELIER</h3><p>Brand Identity</p></div>
+              <span>03 / 06</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="dashboard">
+            <a href="#" class="project-image">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1000&q=85" alt="Analytics dashboard concept" loading="lazy">
+              <span class="project-view">VIEW PROJECT ↗</span>
+            </a>
+            <div class="project-details">
+              <div><h3>DATAFLOW</h3><p>Analytics Platform</p></div>
+              <span>04 / 06</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="web">
+            <a href="#" class="project-image">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1000&q=85" alt="Web development workspace" loading="lazy">
+              <span class="project-view">VIEW PROJECT ↗</span>
+            </a>
+            <div class="project-details">
+              <div><h3>PIXEL HOUSE</h3><p>Development</p></div>
+              <span>05 / 06</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="branding">
+            <a href="#" class="project-image">
+              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1000&q=85" alt="Creative visual direction concept" loading="lazy">
+              <span class="project-view">VIEW PROJECT ↗</span>
+            </a>
+            <div class="project-details">
+              <div><h3>FORME</h3><p>Creative Direction</p></div>
+              <span>06 / 06</span>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="demo-note" data-i18n="demoNote">
+          Featured visuals are demonstration concepts. Replace them with your actual projects before publishing.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+
+        <div class="about-visual reveal">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1000&q=85" alt="Minimal creative workspace" loading="lazy">
+          <span class="image-caption">THE CREATIVE PROCESS / 2026</span>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="eyebrow" data-i18n="aboutEyebrow">02 / ABOUT ME</span>
+          <h2 data-i18n="aboutTitle">Thoughtful design. <span>Meaningful results.</span></h2>
+
+          <p data-i18n="aboutText">
+            I'm a digital creator passionate about turning ideas into
+            practical and beautiful digital experiences. I care about
+            every detail, from the first sketch to the final interaction.
+          </p>
+
+          <a href="#contact" class="text-link" data-i18n="aboutLink">Let's create something together ↗</a>
+
+          <div class="about-facts">
+            <div><strong>01</strong><span data-i18n="factOne">Creative mindset</span></div>
+            <div><strong>02</strong><span data-i18n="factTwo">Clean development</span></div>
+            <div><strong>03</strong><span data-i18n="factThree">User-focused design</span></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <div>
+            <span class="eyebrow" data-i18n="skillsEyebrow">03 / MY TOOLKIT</span>
+            <h2 data-i18n="skillsTitle">Skills & <span>expertise.</span></h2>
+          </div>
+          <p data-i18n="skillsDescription">The technologies and creative disciplines behind my work.</p>
+        </div>
+
+        <div class="skills-grid">
+
+          <div class="skill-card reveal">
+            <span class="skill-icon">01</span>
+            <h3>HTML5</h3>
+            <p>Semantic structure and accessible interfaces.</p>
+            <span class="skill-type">DEVELOPMENT</span>
+          </div>
+
+          <div class="skill-card reveal">
+            <span class="skill-icon">02</span>
+            <h3>CSS3</h3>
+            <p>Responsive layouts, animation and visual systems.</p>
+            <span class="skill-type">DEVELOPMENT</span>
+          </div>
+
+          <div class="skill-card reveal">
+            <span class="skill-icon">03</span>
+            <h3>JavaScript</h3>
+            <p>Interactive experiences and dynamic interfaces.</p>
+            <span class="skill-type">DEVELOPMENT</span>
+          </div>
+
+          <div class="skill-card reveal">
+            <span class="skill-icon">04</span>
+            <h3>UI / UX</h3>
+            <p>Intuitive user journeys and thoughtful layouts.</p>
+            <span class="skill-type">DESIGN</span>
+          </div>
+
+          <div class="skill-card reveal">
+            <span class="skill-icon">05</span>
+            <h3>Responsive Design</h3>
+            <p>Consistent experiences across screen sizes.</p>
+            <span class="skill-type">DESIGN</span>
+          </div>
+
+          <div class="skill-card reveal">
+            <span class="skill-icon">06</span>
+            <h3>SEO</h3>
+            <p>Search-friendly structure and metadata.</p>
+            <span class="skill-type">OPTIMIZATION</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services-section" id="services">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <div>
+            <span class="eyebrow" data-i18n="servicesEyebrow">04 / WHAT I OFFER</span>
+            <h2 data-i18n="servicesTitle">Services that <span>make a difference.</span></h2>
+          </div>
+        </div>
+
+        <div class="service-list">
+
+          <article class="service-row reveal">
+            <span>01</span>
+            <div><h3 data-i18n="serviceOne">Website Design</h3><p data-i18n="serviceOneDesc">Modern, elegant and user-friendly websites.</p></div>
+            <span class="service-arrow">↗</span>
+          </article>
+
+          <article class="service-row reveal">
+            <span>02</span>
+            <div><h3 data-i18n="serviceTwo">Website Development</h3><p data-i18n="serviceTwoDesc">Fast and responsive websites built with modern standards.</p></div>
+            <span class="service-arrow">↗</span>
+          </article>
+
+          <article class="service-row reveal">
+            <span>03</span>
+            <div><h3 data-i18n="serviceThree">Business Websites</h3><p data-i18n="serviceThreeDesc">Professional websites that present your business clearly.</p></div>
+            <span class="service-arrow">↗</span>
+          </article>
+
+          <article class="service-row reveal">
+            <span>04</span>
+            <div><h3 data-i18n="serviceFour">Dashboard Interfaces</h3><p data-i18n="serviceFourDesc">Organized interfaces for business and data management.</p></div>
+            <span class="service-arrow">↗</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section process-section">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <div>
+            <span class="eyebrow" data-i18n="processEyebrow">05 / HOW I WORK</span>
+            <h2 data-i18n="processTitle">From idea to <span>reality.</span></h2>
+          </div>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-card reveal"><span>01</span><h3 data-i18n="processOne">Discovery</h3><p data-i18n="processOneDesc">Understanding your goals and project requirements.</p></div>
+          <div class="process-card reveal"><span>02</span><h3 data-i18n="processTwo">Planning</h3><p data-i18n="processTwoDesc">Creating the structure and experience.</p></div>
+          <div class="process-card reveal"><span>03</span><h3 data-i18n="processThree">Development</h3><p data-i18n="processThreeDesc">Building and refining every detail.</p></div>
+          <div class="process-card reveal"><span>04</span><h3 data-i18n="processFour">Delivery</h3><p data-i18n="processFourDesc">Testing, final adjustments and handover.</p></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section testimonials-section">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <div>
+            <span class="eyebrow" data-i18n="reviewsEyebrow">06 / CLIENT EXPERIENCE</span>
+            <h2 data-i18n="reviewsTitle">Built on <span>good experiences.</span></h2>
+          </div>
+        </div>
+
+        <div class="testimonial-placeholder reveal">
+          <span class="quote-mark">“</span>
+          <h3 data-i18n="reviewsPlaceholder">Your next client's words could be here.</h3>
+          <p data-i18n="reviewsDesc">Add genuine feedback from clients after completing real projects.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq-section">
+      <div class="container faq-grid">
+
+        <div class="faq-heading reveal">
+          <span class="eyebrow" data-i18n="faqEyebrow">07 / FAQ</span>
+          <h2 data-i18n="faqTitle">A few things you might <span>wonder.</span></h2>
+        </div>
+
+        <div class="faq-list">
+
+          <details class="faq-item reveal">
+            <summary data-i18n="faqOne">What kind of websites can you build?</summary>
+            <p data-i18n="faqOneAnswer">Business websites, portfolios, landing pages and dashboard interfaces.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary data-i18n="faqTwo">Will my website work on mobile?</summary>
+            <p data-i18n="faqTwoAnswer">Yes. Responsive design is part of the development process.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary data-i18n="faqThree">Can I request custom features?</summary>
+            <p data-i18n="faqThreeAnswer">Yes. Share your requirements through the project request form.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary data-i18n="faqFour">How can I start a project?</summary>
+            <p data-i18n="faqFourAnswer">Complete the project form below and send your request through WhatsApp.</p>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+
+        <div class="contact-heading reveal">
+          <span class="eyebrow" data-i18n="contactEyebrow">08 / LET'S WORK TOGETHER</span>
+          <h2 data-i18n="contactTitle">Have an idea? <span>Let's build it.</span></h2>
+          <p data-i18n="contactDescription">Tell me about your project. Let's make something meaningful.</p>
+        </div>
+
+        <div class="contact-grid">
+
+          <form class="contact-form reveal" id="contactForm">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="clientName" data-i18n="labelName">Your name *</label>
+                <input id="clientName" name="name" type="text" required maxlength="80" placeholder="John Doe">
+              </div>
+
+              <div class="form-group">
+                <label for="clientEmail" data-i18n="labelEmail">Email address *</label>
+                <input id="clientEmail" name="email" type="email" required maxlength="120" placeholder="hello@example.com">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="projectType" data-i18n="labelType">Project type *</label>
+                <select id="projectType" name="type" required>
+                  <option value="" data-i18n="selectType">Select a service</option>
+                  <option value="Website Design">Website Design</option>
+                  <option value="Website Development">Website Development</option>
+                  <option value="Business Website">Business Website</option>
+                  <option value="Dashboard">Dashboard</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="budget" data-i18n="labelBudget">Estimated budget</label>
+                <select id="budget" name="budget">
+                  <option value="Not decided">Not decided</option>
+                  <option value="Under 500">Under 500</option>
+                  <option value="500 - 1500">500 - 1500</option>
+                  <option value="1500 - 5000">1500 - 5000</option>
+                  <option value="5000+">5000+</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="projectDetails" data-i18n="labelDetails">Tell me about your project *</label>
+              <textarea id="projectDetails" name="details" required maxlength="3000" rows="6" placeholder="Describe your idea, goals and requirements..."></textarea>
+            </div>
+
+            <button type="submit" class="button submit-button">
+              <span data-i18n="submitButton">Send project request</span>
+              <span>↗</span>
+            </button>
+
+            <p class="form-note" data-i18n="formNote">
+              Your request will be prepared as a WhatsApp message. No data is stored by this demo form.
+            </p>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+
+          </form>
+
+          <aside class="contact-sidebar reveal">
+
+            <div class="contact-card">
+              <span class="eyebrow" data-i18n="directContact">DIRECT CONTACT</span>
+              <h3 data-i18n="contactSidebarTitle">Let's talk about your next project.</h3>
+
+              <div class="contact-method">
+                <span>WHATSAPP</span>
+                <button type="button" class="copy-link" data-contact="whatsapp">Set up your WhatsApp ↗</button>
+              </div>
+
+              <div class="contact-method">
+                <span>EMAIL</span>
+                <button type="button" class="copy-link" data-contact="email">Set up your email ↗</button>
+              </div>
+
+              <div class="contact-method">
+                <span>INSTAGRAM</span>
+                <a href="#" data-social="instagram">Visit Instagram ↗</a>
+              </div>
+
+              <div class="contact-method">
+                <span>GITHUB</span>
+                <a href="#" data-social="github">Visit GitHub ↗</a>
+              </div>
+
+              <div class="contact-method">
+                <span>LINKEDIN</span>
+                <a href="#" data-social="linkedin">Visit LinkedIn ↗</a>
+              </div>
+            </div>
+
+            <div class="contact-mini">
+              <span class="status-dot"></span>
+              <span data-i18n="contactAvailable">Open to interesting projects</span>
+            </div>
+
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+
+      <a href="#home" class="logo">NOIR<span>®</span></a>
+
+      <p data-i18n="footerText">Thoughtfully designed. Carefully developed.</p>
+
+      <div class="footer-socials">
+        <a href="#" data-social="instagram">Instagram ↗</a>
+        <a href="#" data-social="github">GitHub ↗</a>
+        <a href="#" data-social="linkedin">LinkedIn ↗</a>
+      </div>
+
+      <span class="copyright">© <span id="year"></span> NOIR STUDIO</span>
+
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+</body>
+</html>
